@@ -12,6 +12,18 @@ Each controller (Xbox, Playstation, etc.) has different mappings when connect to
 * `invertPitch=0`
 * `invertYaw=1`
 
+## Radiomaster TX16S
+* `pitch=1`
+* `roll=0`
+* `throttle=2`
+* `yaw=3`
+* `deadzone=0.05`
+* `throttleCenterPosition=0`
+* `invertThrottle=0`
+* `invertRoll=0`
+* `invertPitch=0`
+* `invertYaw=1`
+
 
 ## Playstation 4
 * `throttle=1`
