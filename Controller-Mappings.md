@@ -37,7 +37,7 @@ Each controller (Xbox, Playstation, etc.) has different mappings when connect to
 * `invertPitch=1`
 * `invertYaw=1`
 
-## Xbox One
+## Xbox One / Playstation 3
 * `throttle=1`
 * `roll=2`
 * `pitch=3`
