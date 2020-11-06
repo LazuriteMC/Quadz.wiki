@@ -1,4 +1,4 @@
-### Welcome to the FPV-Racing-Mod-Fabric wiki!
+### Welcome to the FPV Racing Mod wiki!
 
-[List of Controller Mappings](https://github.com/ethanejohnsons/FPV-Racing-Mod-Fabric/wiki/Controller-Mappings)
+[Controller Mappings](https://github.com/ethanejohnsons/FPV-Racing-Mod-Fabric/wiki/Controller-Mappings)
 
