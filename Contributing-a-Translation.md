@@ -48,7 +48,7 @@ Once all of the translations are entered, scroll down and click on `Commit new f
 
 # Step 7
 
-Once you have committed your new file, click on `Pull request` in the upper right. This will start the process of creating a pull request from your fork into the our repository from which you forked from.
+Once you have committed your new file, click on `Pull request` in the upper right. This will start the process of creating a pull request from your fork into the repository from which you forked from.
 
 ![](https://media.discordapp.net/attachments/517129521745625089/774452763899854868/7.png?width=1248&height=702)
 
