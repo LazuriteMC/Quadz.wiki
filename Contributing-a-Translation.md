@@ -34,6 +34,8 @@ Name your new file `lang_code.json` where `lang_code` is the language code that 
 
 Now, copy and paste the contents of another language file and replace the value portion of each key with your translation. For example, one of the keys is `itemGroup.fpvracing.items` with a corresponding value of `FPV Racing` (in `en_us.json`). The `FPV Racing` part is what's to be translated for that key while the `itemGroup.fpvracing.items` part remains unchanged.
 
+Note that some languages may have characters that need to be represented using Unicode codes. For example, in order to represent the `é` character, the string `\u00e9` would be used instead. A list of Unicode characters can be found [here](https://en.wikipedia.org/wiki/List_of_Unicode_characters).
+
 ![](https://media.discordapp.net/attachments/517129521745625089/774452760685838356/5.png?width=1248&height=702)
 
 # Step 6
