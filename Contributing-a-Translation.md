@@ -24,7 +24,7 @@ Ensure that you are viewing your fork; then navigate to the `FPV-Racing-Mod-Fabr
 
 # Step 4
 
-Once there, click on `Add folder > Create new file` in the upper right.
+Once there, click on `Add file > Create new file` in the upper right.
 
 ![](https://media.discordapp.net/attachments/517129521745625089/774452759659020288/4.png?width=1248&height=702)
 
