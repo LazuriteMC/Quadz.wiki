@@ -36,6 +36,8 @@ Now, copy and paste the contents of another language file and replace the value 
 
 Note that some languages may have characters that need to be represented using Unicode codes. For example, in order to represent the `é` character, the string `\u00e9` would be used instead. A list of Unicode characters can be found [here](https://en.wikipedia.org/wiki/List_of_Unicode_characters).
 
+Ignore and keep `\n` when translating. This is a newline character that is needed for formatting when outputting these strings.
+
 ![](https://media.discordapp.net/attachments/517129521745625089/774452760685838356/5.png?width=1248&height=702)
 
 # Step 6
