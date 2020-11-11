@@ -6,13 +6,13 @@ This entry will guide you on how to fork this repository, add a `.json` language
 
 Ensure that you are viewing the [development](https://github.com/LazuriteMC/FPV-Racing-Mod-Fabric/tree/development) branch of the repository. Once there, click on `Fork` in the upper right.
 
-![](https://media.discordapp.net/attachments/517129521745625089/774452754512478268/1.png?width=1248&height=702)
+![](https://drive.google.com/uc?export=view&id=1buDodrfRUb6llej1d75IbpHLpUOIOiWY)
 
 # Step 2
 
 After clicking on `Fork`, you will be able to choose where you want to fork to. You will most likely see only one option here unless you belong to an Github organization, team, etc.
 
-![](https://media.discordapp.net/attachments/517129521745625089/774452756856569857/2.png?width=1248&height=702)
+![](https://drive.google.com/uc?export=view&id=1cGMXr_nIGXp5Gom68qM3KtR0rPlSWOPg)
 
 # Step 3
 
@@ -20,13 +20,13 @@ Now your fork has been created.
 
 Ensure that you are viewing your fork; then navigate to the `FPV-Racing-Mod-Fabric/src/main/resources/assets/fpvracing/lang` folder.
 
-![](https://media.discordapp.net/attachments/517129521745625089/774452758526558228/3.png?width=1248&height=702)
+![](https://drive.google.com/uc?export=view&id=1qQozBM191EzRZ0Kf2ITX8IlU3hO4MYP2)
 
 # Step 4
 
 Once there, click on `Add file > Create new file` in the upper right.
 
-![](https://media.discordapp.net/attachments/517129521745625089/774452759659020288/4.png?width=1248&height=702)
+![](https://drive.google.com/uc?export=view&id=1hVpJ9Yjk2OhPN2q8mNpk5u73KAI2yXuq)
 
 # Step 5
 
@@ -38,19 +38,19 @@ Note that some languages may have characters that need to be represented using U
 
 Ignore and keep `\n` when translating. This is a newline character that is needed for formatting when outputting these strings.
 
-![](https://media.discordapp.net/attachments/517129521745625089/774452760685838356/5.png?width=1248&height=702)
+![](https://drive.google.com/uc?export=view&id=1hmtMkYOL1y0Vf3cI5ZprnIKhrvBqVXTN)
 
 # Step 6
 
 Once all of the translations are entered, scroll down and click on `Commit new file` at the bottom of the page. This will make a commit for your new language file on your fork.
 
-![](https://media.discordapp.net/attachments/517129521745625089/774452761785925682/6.png?width=1248&height=702)
+![](https://drive.google.com/uc?export=view&id=18SccKtBuopyPJoAW_YQToU44jAmWSqwW)
 
 # Step 7
 
 Once you have committed your new file, click on `Pull request` in the upper right. This will start the process of creating a pull request from your fork into the repository from which you forked from.
 
-![](https://media.discordapp.net/attachments/517129521745625089/774452763899854868/7.png?width=1248&height=702)
+![](https://drive.google.com/uc?export=view&id=14viDMfUyqsJ0Wo_yugOnEgnQPKF9suoE)
 
 # Step 8
 
@@ -58,7 +58,7 @@ Ensure that the base and head repositories and branches are correct. The primary
 
 Assuming this is correct, click on `Create pull request`.
 
-![](https://media.discordapp.net/attachments/517129521745625089/774462224320299068/8.png?width=1248&height=702)
+![](https://drive.google.com/uc?export=view&id=1nuU34pDLWF0gmMIQTfsnTQI4O04Rd2yu)
 
 # Step 9
 
@@ -66,7 +66,7 @@ Here you can leave a comment on your pull request if you have something you'd li
 
 Click again on `Create pull request`.
 
-![](https://media.discordapp.net/attachments/517129521745625089/774452765837623345/9.png?width=1248&height=702)
+![](https://drive.google.com/uc?export=view&id=12WdFIybJUGGymi6NOKFpCeKvaHeEwsvz)
 
 # Step 10
 
